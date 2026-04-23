@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Girls Math</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" aria-label="Girls Math">
+    <section class="identity" aria-labelledby="page-title">
+      <h1 id="page-title">Girls Math</h1>
+      <p class="signature">Rosa, simples e sem enrolação.</p>
+    </section>
+
+    <section class="calculator" aria-label="Calculadora">
+      <header class="topbar">
+        <div class="monogram" aria-hidden="true">GM</div>
+        <div>
+          <p class="calc-name">Calculadora</p>
+          <p class="calc-owner">Girls Math</p>
+        </div>
+      </header>
+
+      <div class="display" aria-live="polite">
+        <div class="history" id="history">Pronto</div>
+        <output class="result" id="display">0</output>
+      </div>
+
+      <div class="quick-actions" aria-label="Acoes rapidas">
+        <button type="button" class="mini-button" data-action="copy" title="Copiar resultado">copiar</button>
+        <button type="button" class="mini-button icon-button" data-action="backspace" title="Apagar ultimo digito">DEL</button>
+        <button type="button" class="mini-button" data-action="clear-entry" title="Limpar entrada">CE</button>
+      </div>
+
+      <div class="keys" aria-label="Teclado da calculadora">
+        <button type="button" class="key soft-red" data-action="clear">AC</button>
+        <button type="button" class="key soft" data-action="percent">%</button>
+        <button type="button" class="key soft" data-action="toggle-sign">+/-</button>
+        <button type="button" class="key operator" data-operator="/">/</button>
+
+        <button type="button" class="key" data-number="7">7</button>
+        <button type="button" class="key" data-number="8">8</button>
+        <button type="button" class="key" data-number="9">9</button>
+        <button type="button" class="key operator" data-operator="*">x</button>
+
+        <button type="button" class="key" data-number="4">4</button>
+        <button type="button" class="key" data-number="5">5</button>
+        <button type="button" class="key" data-number="6">6</button>
+        <button type="button" class="key operator" data-operator="-">-</button>
+
+        <button type="button" class="key" data-number="1">1</button>
+        <button type="button" class="key" data-number="2">2</button>
+        <button type="button" class="key" data-number="3">3</button>
+        <button type="button" class="key operator" data-operator="+">+</button>
+
+        <button type="button" class="key wide" data-number="0">0</button>
+        <button type="button" class="key" data-action="decimal">,</button>
+        <button type="button" class="key equals" data-action="calculate">=</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
